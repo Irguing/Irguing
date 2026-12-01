@@ -32,4 +32,4 @@ One agent builds, another reviews each delivery through written handoff files. E
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/irguing) · irguingfrautes@gmail.com
+[irguing.dev](https://irguing.dev) · [LinkedIn](https://www.linkedin.com/in/irguing) · irguingfrautes@gmail.com
